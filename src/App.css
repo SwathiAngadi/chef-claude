@@ -1,0 +1,156 @@
+header{
+    display: flex;
+    justify-content: center;
+    height: 80px;
+    box-shadow: 0px 1px 3px 0px grey
+  
+  }
+  form{
+    padding: 1em;
+    display: flex;
+    gap: 12px;
+    align-items:center
+  
+  }
+  .myButton{
+    background-color: black;
+    color: white;
+    border-radius: 3px;
+  }
+  .myButton::before {
+    content: "+";
+    margin-right: 5px;
+   
+  }
+  .counter{
+    display: flex;
+  }
+  .count{
+    border-radius: 50%;
+    padding:1em;
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    width: 1em;
+    text-align: center;
+  }
+  .countBtn{
+    border-radius: 50%;
+    padding:1em;
+    border: 1px solid grey;
+    background-color: white;
+    color:black;
+    height: 3em;
+    font-weight: 800;
+    margin-top: 4.5em;
+    width: 3em;
+    text-align: center;
+  }
+  .minus{
+    margin-left: -1em;
+    ;
+  }
+  .plus{
+    margin-right: -1em;
+    z-index: 1;
+  }
+  .btn {
+    border-radius: 10%;
+    padding: 1em;
+    background-color: green;
+    color: white;
+  }
+  .conatctCard{
+    margin: 1em;
+    display: block;
+    text-align: left;
+    padding: 1em;
+    border: 1px solid brown;
+    border-radius: 5%;
+    width: 10em;
+  }
+  .conatctCard img{
+    width: 9em;;
+  }
+  .conatctCard button {
+    background: none;
+    border: none;
+  }
+   .conatctCard .fav_person{
+    width:1.5em;
+    float: left;
+    display: block;
+   }
+   .Form1{
+    display: block;
+    margin: 1em;
+    padding: 2em;
+    width: min-content;
+    border: 1px solid grey;
+    background-color: beige;
+    
+   }
+   .Form1 input {
+    display: block;
+    padding: 0.5em;
+    width:15em;
+    border-radius: 15px;
+   }
+   .Form1 button {
+    display: block;
+    margin : 2em 0;
+    padding: .5em;
+    width: 16.3em;
+    border-radius: 15px;
+   }
+   fieldset{
+    display: flex;
+    flex-flow: column;
+    text-align: left;
+   
+   }
+   .working {
+    width: initial !important;
+    display: flex !important;
+   }
+   .text{
+    padding: .5em;
+    width: 15em;
+   border: 2px solid grey
+   }
+   .Form2 { 
+    justify-content: center;
+   }
+   .Form2 .enteredIngredient{
+    width: 33em !important;
+    height: 2em;
+   }
+   .ready{
+    background: lightgrey;
+      padding: 1em;
+   }
+   
+   .recipe {
+    float: right;
+    background: chocolate;
+    color: white;
+    padding: 0.4em;
+    border: 1px solid chocolate;
+    border-radius: 5px;
+    margin-top: -4em;
+   }
+  .Form2 .myButton{
+    height: 2.5em;
+  }
+   .btnPods{
+    width: 80px;
+    height: 80px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px ;
+    border-color: rgb(224, 212, 212);
+    opacity:0.1;
+   }
+   .btnPods.on{
+    opacity: 1;
+   }
